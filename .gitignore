@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Google API credentials
+credentials.json
+token.json
+
+# Logs
+*.log
+
+# Temp folders
+dbz_pinterest_temp/
+
+# Progress files
+dbz_hashes.json
+dbz_pinterest_progress.json
+dbz_progress.json
+
+# VS Code
+.vscode/
+
+# Environment
+.env
